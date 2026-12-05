@@ -1,36 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
-<defs>
-<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
-<stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
-</linearGradient>
-</defs>
-<rect width="900" height="300" rx="14" fill="#0d1117"/>
-<rect x="1" y="1" width="898" height="298" rx="14" fill="none" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" rx="15" fill="#0d1117"/>
+<rect x="1" y="1" width="998" height="418" rx="15" fill="none" stroke="#30363d"/>
 <g font-family="Arial, sans-serif">
-<text x="450" y="30" text-anchor="middle" fill="#58a6ff" font-size="21" font-weight="bold">Commit Activity Across Public Branches</text>
-<text x="450" y="56" text-anchor="middle" fill="#c9d1d9" font-size="14">SHASHANKSV16 | Last 30 days | 24 personal commits</text>
-<line x1="65" y1="245.0" x2="870" y2="245.0" stroke="#30363d" stroke-dasharray="4 4"/>
-<text x="53" y="249.0" text-anchor="end" fill="#8b949e" font-size="12">0</text>
-<line x1="65" y1="205.0" x2="870" y2="205.0" stroke="#30363d" stroke-dasharray="4 4"/>
-<text x="53" y="209.0" text-anchor="end" fill="#8b949e" font-size="12">4</text>
-<line x1="65" y1="165.0" x2="870" y2="165.0" stroke="#30363d" stroke-dasharray="4 4"/>
-<text x="53" y="169.0" text-anchor="end" fill="#8b949e" font-size="12">8</text>
-<line x1="65" y1="125.0" x2="870" y2="125.0" stroke="#30363d" stroke-dasharray="4 4"/>
-<text x="53" y="129.0" text-anchor="end" fill="#8b949e" font-size="12">12</text>
-<line x1="65" y1="85.0" x2="870" y2="85.0" stroke="#30363d" stroke-dasharray="4 4"/>
-<text x="53" y="89.0" text-anchor="end" fill="#8b949e" font-size="12">16</text>
-<polygon points="65,245 65.00,245.00 92.76,245.00 120.52,245.00 148.28,245.00 176.03,245.00 203.79,245.00 231.55,245.00 259.31,245.00 287.07,245.00 314.83,245.00 342.59,245.00 370.34,245.00 398.10,245.00 425.86,245.00 453.62,245.00 481.38,245.00 509.14,245.00 536.90,245.00 564.66,245.00 592.41,245.00 620.17,245.00 647.93,245.00 675.69,245.00 703.45,245.00 731.21,245.00 758.97,245.00 786.72,245.00 814.48,165.00 842.24,245.00 870.00,85.00 870,245" fill="url(#area)"/>
-<polyline points="65.00,245.00 92.76,245.00 120.52,245.00 148.28,245.00 176.03,245.00 203.79,245.00 231.55,245.00 259.31,245.00 287.07,245.00 314.83,245.00 342.59,245.00 370.34,245.00 398.10,245.00 425.86,245.00 453.62,245.00 481.38,245.00 509.14,245.00 536.90,245.00 564.66,245.00 592.41,245.00 620.17,245.00 647.93,245.00 675.69,245.00 703.45,245.00 731.21,245.00 758.97,245.00 786.72,245.00 814.48,165.00 842.24,245.00 870.00,85.00" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
-<circle cx="814.4827586206897" cy="165.0" r="3.5" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
-<circle cx="870.0" cy="85.0" r="3.5" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
-<text x="65.0" y="270" text-anchor="middle" fill="#8b949e" font-size="11">06 Nov</text>
-<text x="203.79310344827587" y="270" text-anchor="middle" fill="#8b949e" font-size="11">11 Nov</text>
-<text x="342.58620689655174" y="270" text-anchor="middle" fill="#8b949e" font-size="11">16 Nov</text>
-<text x="481.37931034482756" y="270" text-anchor="middle" fill="#8b949e" font-size="11">21 Nov</text>
-<text x="620.1724137931035" y="270" text-anchor="middle" fill="#8b949e" font-size="11">26 Nov</text>
-<text x="758.9655172413793" y="270" text-anchor="middle" fill="#8b949e" font-size="11">01 Dec</text>
-<text x="870.0" y="270" text-anchor="middle" fill="#8b949e" font-size="11">05 Dec</text>
-<text x="450" y="287" text-anchor="middle" fill="#8b949e" font-size="10">Public branch history | Deduplicated by commit SHA</text>
+<text x="500" y="32" text-anchor="middle" fill="#58a6ff" font-size="23" font-weight="bold">Three-Year Commit Activity</text>
+<text x="500" y="57" text-anchor="middle" fill="#c9d1d9" font-size="14">SHASHANKSV16 | 95 personal commits</text>
+<rect x="65" y="75" width="270" height="50" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="80" y="106" fill="#64748b" font-size="17" font-weight="bold">2024</text>
+<text x="320" y="106" text-anchor="end" fill="#ffffff" font-size="17" font-weight="bold">0 commits</text>
+<rect x="365" y="75" width="270" height="50" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="380" y="106" fill="#38bdf8" font-size="17" font-weight="bold">2025</text>
+<text x="620" y="106" text-anchor="end" fill="#ffffff" font-size="17" font-weight="bold">70 commits</text>
+<rect x="665" y="75" width="270" height="50" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="680" y="106" fill="#34d399" font-size="17" font-weight="bold">2026 YTD</text>
+<text x="920" y="106" text-anchor="end" fill="#ffffff" font-size="17" font-weight="bold">25 commits</text>
+<line x1="65" y1="345.0" x2="970" y2="345.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="349.0" text-anchor="end" fill="#8b949e" font-size="12">0</text>
+<line x1="65" y1="295.0" x2="970" y2="295.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="299.0" text-anchor="end" fill="#8b949e" font-size="12">7</text>
+<line x1="65" y1="245.0" x2="970" y2="245.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="249.0" text-anchor="end" fill="#8b949e" font-size="12">14</text>
+<line x1="65" y1="195.0" x2="970" y2="195.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="199.0" text-anchor="end" fill="#8b949e" font-size="12">21</text>
+<line x1="65" y1="145.0" x2="970" y2="145.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="149.0" text-anchor="end" fill="#8b949e" font-size="12">28</text>
+<rect x="75.56" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Jan 2024: 0 commits</title></rect>
+<rect x="92.15" y="316.43" width="13.59" height="28.57" rx="2" fill="#38bdf8"><title>Jan 2025: 4 commits</title></rect>
+<rect x="108.74" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Jan 2026: 0 commits</title></rect>
+<text x="102.70833333333334" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Jan</text>
+<rect x="150.98" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Feb 2024: 0 commits</title></rect>
+<rect x="167.57" y="337.86" width="13.59" height="7.14" rx="2" fill="#38bdf8"><title>Feb 2025: 1 commits</title></rect>
+<rect x="184.16" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Feb 2026: 0 commits</title></rect>
+<text x="178.12500000000003" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Feb</text>
+<rect x="226.39" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Mar 2024: 0 commits</title></rect>
+<rect x="242.98" y="345.00" width="13.59" height="0.00" rx="2" fill="#38bdf8"><title>Mar 2025: 0 commits</title></rect>
+<rect x="259.58" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Mar 2026: 0 commits</title></rect>
+<text x="253.54166666666669" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Mar</text>
+<rect x="301.81" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Apr 2024: 0 commits</title></rect>
+<rect x="318.40" y="345.00" width="13.59" height="0.00" rx="2" fill="#38bdf8"><title>Apr 2025: 0 commits</title></rect>
+<rect x="334.99" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Apr 2026: 0 commits</title></rect>
+<text x="328.9583333333333" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Apr</text>
+<rect x="377.23" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>May 2024: 0 commits</title></rect>
+<rect x="393.82" y="345.00" width="13.59" height="0.00" rx="2" fill="#38bdf8"><title>May 2025: 0 commits</title></rect>
+<rect x="410.41" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>May 2026: 0 commits</title></rect>
+<text x="404.375" y="365" text-anchor="middle" fill="#8b949e" font-size="12">May</text>
+<rect x="452.64" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Jun 2024: 0 commits</title></rect>
+<rect x="469.23" y="295.00" width="13.59" height="50.00" rx="2" fill="#38bdf8"><title>Jun 2025: 7 commits</title></rect>
+<rect x="485.83" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Jun 2026: 0 commits</title></rect>
+<text x="479.7916666666667" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Jun</text>
+<rect x="528.06" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Jul 2024: 0 commits</title></rect>
+<rect x="544.65" y="145.00" width="13.59" height="200.00" rx="2" fill="#38bdf8"><title>Jul 2025: 28 commits</title></rect>
+<rect x="561.24" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Jul 2026: 0 commits</title></rect>
+<text x="555.2083333333334" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Jul</text>
+<rect x="603.48" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Aug 2024: 0 commits</title></rect>
+<rect x="620.07" y="323.57" width="13.59" height="21.43" rx="2" fill="#38bdf8"><title>Aug 2025: 3 commits</title></rect>
+<rect x="636.66" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Aug 2026: 0 commits</title></rect>
+<text x="630.6250000000001" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Aug</text>
+<rect x="678.89" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Sep 2024: 0 commits</title></rect>
+<rect x="695.48" y="302.14" width="13.59" height="42.86" rx="2" fill="#38bdf8"><title>Sep 2025: 6 commits</title></rect>
+<rect x="712.08" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Sep 2026: 0 commits</title></rect>
+<text x="706.0416666666667" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Sep</text>
+<rect x="754.31" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Oct 2024: 0 commits</title></rect>
+<rect x="770.90" y="345.00" width="13.59" height="0.00" rx="2" fill="#38bdf8"><title>Oct 2025: 0 commits</title></rect>
+<rect x="787.49" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Oct 2026: 0 commits</title></rect>
+<text x="781.4583333333334" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Oct</text>
+<rect x="829.73" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Nov 2024: 0 commits</title></rect>
+<rect x="846.32" y="259.29" width="13.59" height="85.71" rx="2" fill="#38bdf8"><title>Nov 2025: 12 commits</title></rect>
+<rect x="862.91" y="345.00" width="13.59" height="0.00" rx="2" fill="#34d399"><title>Nov 2026: 0 commits</title></rect>
+<text x="856.8750000000001" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Nov</text>
+<rect x="905.14" y="345.00" width="13.59" height="0.00" rx="2" fill="#64748b"><title>Dec 2024: 0 commits</title></rect>
+<rect x="921.73" y="280.71" width="13.59" height="64.29" rx="2" fill="#38bdf8"><title>Dec 2025: 9 commits</title></rect>
+<rect x="938.33" y="166.43" width="13.59" height="178.57" rx="2" fill="#34d399"><title>Dec 2026: 25 commits</title></rect>
+<text x="932.2916666666667" y="365" text-anchor="middle" fill="#8b949e" font-size="12">Dec</text>
+<rect x="340" y="378" width="12" height="12" rx="2" fill="#64748b"/>
+<text x="360" y="389" fill="#c9d1d9" font-size="13">2024</text>
+<rect x="460" y="378" width="12" height="12" rx="2" fill="#38bdf8"/>
+<text x="480" y="389" fill="#c9d1d9" font-size="13">2025</text>
+<rect x="580" y="378" width="12" height="12" rx="2" fill="#34d399"/>
+<text x="600" y="389" fill="#c9d1d9" font-size="13">2026</text>
+<text x="500" y="410" text-anchor="middle" fill="#8b949e" font-size="11">Public branch history | Deduplicated by commit SHA</text>
 </g>
 </svg>
