@@ -31,7 +31,25 @@ REST APIs · JPA · Hibernate · MQTT · WebSockets · AWS Bedrock · Rekognitio
 
 ## Repository & Branch Statistics
 <!-- STATS:START -->
-Statistics will appear after the first successful workflow run.
+**Public repositories:** 11 · **Branches:** 60 · **Unique repository commits:** 110
+
+**Primary languages:** HTML, Java, Jupyter Notebook
+
+| Repository | Branches | Unique commits |
+| --- | ---: | ---: |
+| [CoreJava](https://github.com/SHASHANKSV16/CoreJava) | 27 | 33 |
+| [JDBC](https://github.com/SHASHANKSV16/JDBC) | 3 | 3 |
+| [MDD-detection-using-EEG-signals](https://github.com/SHASHANKSV16/MDD-detection-using-EEG-signals) | 1 | 3 |
+| [pokemon_data_analysis](https://github.com/SHASHANKSV16/pokemon_data_analysis) | 1 | 5 |
+| [servlet](https://github.com/SHASHANKSV16/servlet) | 17 | 17 |
+| [SHASHANKSV16](https://github.com/SHASHANKSV16/SHASHANKSV16) | 1 | 6 |
+| [SHASHANKSV16.github.io](https://github.com/SHASHANKSV16/SHASHANKSV16.github.io) | 1 | 12 |
+| [spring](https://github.com/SHASHANKSV16/spring) | 2 | 2 |
+| [sql](https://github.com/SHASHANKSV16/sql) | 1 | 2 |
+| [WEB-TECHNOLOGIES](https://github.com/SHASHANKSV16/WEB-TECHNOLOGIES) | 5 | 6 |
+| [WEB_INTERNSHIP](https://github.com/SHASHANKSV16/WEB_INTERNSHIP) | 1 | 21 |
+
+Counts include commits by all authors reachable from current public branches, including forks and shared history (deduplicated by SHA). Private repositories and deleted branches are excluded. These are not official GitHub contribution totals.
 <!-- STATS:END -->
 
 ## Contribution Activity
