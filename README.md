@@ -52,8 +52,7 @@ REST APIs · JPA · Hibernate · MQTT · WebSockets · AWS Bedrock · Rekognitio
 Counts include commits by all authors reachable from current public branches, including forks and shared history (deduplicated by SHA). Private repositories and deleted branches are excluded. These are not official GitHub contribution totals.
 <!-- STATS:END -->
 
-## Contribution Activity
-## 📈 Contribution Activity
+
 
 ## 📈 Contribution Activity
 
