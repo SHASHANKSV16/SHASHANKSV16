@@ -55,10 +55,10 @@ Counts include commits by all authors reachable from current public branches, in
 ## Contribution Activity
 ## 📈 Contribution Activity
 
+## 📈 Contribution Activity
+
 <div align="center">
-
   <img width="100%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=SHASHANKSV16&bg_color=0d1117&color=58a6ff&line=2f81f7&point=ffffff&area=true&hide_border=true"
-       alt="GitHub Contribution Graph"/>
-
+       src="./assets/contribution-graph.svg"
+       alt="GitHub Contribution Activity"/>
 </div>
