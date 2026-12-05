@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+<defs>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+<stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+</linearGradient>
+</defs>
+<rect width="900" height="300" rx="14" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="none" stroke="#30363d"/>
+<g font-family="Arial, sans-serif">
+<text x="450" y="30" text-anchor="middle" fill="#58a6ff" font-size="21" font-weight="bold">Commit Activity Across Public Branches</text>
+<text x="450" y="56" text-anchor="middle" fill="#c9d1d9" font-size="14">SHASHANKSV16 | Last 30 days | 24 personal commits</text>
+<line x1="65" y1="245.0" x2="870" y2="245.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="249.0" text-anchor="end" fill="#8b949e" font-size="12">0</text>
+<line x1="65" y1="205.0" x2="870" y2="205.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="209.0" text-anchor="end" fill="#8b949e" font-size="12">4</text>
+<line x1="65" y1="165.0" x2="870" y2="165.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="169.0" text-anchor="end" fill="#8b949e" font-size="12">8</text>
+<line x1="65" y1="125.0" x2="870" y2="125.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="129.0" text-anchor="end" fill="#8b949e" font-size="12">12</text>
+<line x1="65" y1="85.0" x2="870" y2="85.0" stroke="#30363d" stroke-dasharray="4 4"/>
+<text x="53" y="89.0" text-anchor="end" fill="#8b949e" font-size="12">16</text>
+<polygon points="65,245 65.00,245.00 92.76,245.00 120.52,245.00 148.28,245.00 176.03,245.00 203.79,245.00 231.55,245.00 259.31,245.00 287.07,245.00 314.83,245.00 342.59,245.00 370.34,245.00 398.10,245.00 425.86,245.00 453.62,245.00 481.38,245.00 509.14,245.00 536.90,245.00 564.66,245.00 592.41,245.00 620.17,245.00 647.93,245.00 675.69,245.00 703.45,245.00 731.21,245.00 758.97,245.00 786.72,245.00 814.48,165.00 842.24,245.00 870.00,85.00 870,245" fill="url(#area)"/>
+<polyline points="65.00,245.00 92.76,245.00 120.52,245.00 148.28,245.00 176.03,245.00 203.79,245.00 231.55,245.00 259.31,245.00 287.07,245.00 314.83,245.00 342.59,245.00 370.34,245.00 398.10,245.00 425.86,245.00 453.62,245.00 481.38,245.00 509.14,245.00 536.90,245.00 564.66,245.00 592.41,245.00 620.17,245.00 647.93,245.00 675.69,245.00 703.45,245.00 731.21,245.00 758.97,245.00 786.72,245.00 814.48,165.00 842.24,245.00 870.00,85.00" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="814.4827586206897" cy="165.0" r="3.5" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+<circle cx="870.0" cy="85.0" r="3.5" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="65.0" y="270" text-anchor="middle" fill="#8b949e" font-size="11">06 Nov</text>
+<text x="203.79310344827587" y="270" text-anchor="middle" fill="#8b949e" font-size="11">11 Nov</text>
+<text x="342.58620689655174" y="270" text-anchor="middle" fill="#8b949e" font-size="11">16 Nov</text>
+<text x="481.37931034482756" y="270" text-anchor="middle" fill="#8b949e" font-size="11">21 Nov</text>
+<text x="620.1724137931035" y="270" text-anchor="middle" fill="#8b949e" font-size="11">26 Nov</text>
+<text x="758.9655172413793" y="270" text-anchor="middle" fill="#8b949e" font-size="11">01 Dec</text>
+<text x="870.0" y="270" text-anchor="middle" fill="#8b949e" font-size="11">05 Dec</text>
+<text x="450" y="287" text-anchor="middle" fill="#8b949e" font-size="10">Public branch history | Deduplicated by commit SHA</text>
+</g>
+</svg>
