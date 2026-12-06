@@ -31,7 +31,7 @@ REST APIs · JPA · Hibernate · MQTT · WebSockets · AWS Bedrock · Rekognitio
 
 ## Repository & Branch Statistics
 <!-- STATS:START -->
-**Public repositories:** 11 · **Branches:** 60 · **Unique repository commits:** 120
+**Public repositories:** 11 · **Branches:** 60 · **Unique repository commits:** 121
 
 **Primary languages:** HTML, Java, Jupyter Notebook
 
@@ -42,7 +42,7 @@ REST APIs · JPA · Hibernate · MQTT · WebSockets · AWS Bedrock · Rekognitio
 | [MDD-detection-using-EEG-signals](https://github.com/SHASHANKSV16/MDD-detection-using-EEG-signals) | 1 | 3 |
 | [pokemon_data_analysis](https://github.com/SHASHANKSV16/pokemon_data_analysis) | 1 | 5 |
 | [servlet](https://github.com/SHASHANKSV16/servlet) | 17 | 17 |
-| [SHASHANKSV16](https://github.com/SHASHANKSV16/SHASHANKSV16) | 1 | 16 |
+| [SHASHANKSV16](https://github.com/SHASHANKSV16/SHASHANKSV16) | 1 | 17 |
 | [SHASHANKSV16.github.io](https://github.com/SHASHANKSV16/SHASHANKSV16.github.io) | 1 | 12 |
 | [spring](https://github.com/SHASHANKSV16/spring) | 2 | 2 |
 | [sql](https://github.com/SHASHANKSV16/sql) | 1 | 2 |
